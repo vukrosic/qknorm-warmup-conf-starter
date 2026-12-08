@@ -1,0 +1,784 @@
+{
+ "tie": 0.01,
+ "cells": [
+  {
+   "setting": "main",
+   "lr": 0.005,
+   "on": {
+    "best_W": 0,
+    "best_loss": 4.66234,
+    "no_warmup_cost": 0.0,
+    "near_best_W": [
+     0,
+     10
+    ],
+    "Ws": [
+     0,
+     10,
+     40
+    ],
+    "edge": false
+   },
+   "off": {
+    "best_W": 0,
+    "best_loss": 4.6691,
+    "no_warmup_cost": 0.0,
+    "near_best_W": [
+     0,
+     40
+    ],
+    "Ws": [
+     0,
+     10,
+     40
+    ],
+    "edge": false
+   },
+   "same_best": true,
+   "best_W_ratio": 1.0,
+   "off_best_in_on_near": true,
+   "on_best_in_off_near": true,
+   "on_loss_at_off_best": 0.0,
+   "off_loss_at_on_best": 0.0
+  },
+  {
+   "setting": "main",
+   "lr": 0.01,
+   "on": {
+    "best_W": 5,
+    "best_loss": 4.58984,
+    "no_warmup_cost": 0.00642,
+    "near_best_W": [
+     0,
+     10
+    ],
+    "Ws": [
+     0,
+     5,
+     10,
+     20,
+     40,
+     80,
+     160
+    ],
+    "edge": false
+   },
+   "off": {
+    "best_W": 0,
+    "best_loss": 4.60446,
+    "no_warmup_cost": 0.0,
+    "near_best_W": [
+     0,
+     10
+    ],
+    "Ws": [
+     0,
+     5,
+     10,
+     20,
+     40,
+     80,
+     160
+    ],
+    "edge": false
+   },
+   "same_best": false,
+   "best_W_ratio": 0.5,
+   "off_best_in_on_near": true,
+   "on_best_in_off_near": true,
+   "on_loss_at_off_best": 0.00642,
+   "off_loss_at_on_best": 0.00215
+  },
+  {
+   "setting": "main",
+   "lr": 0.03,
+   "on": {
+    "best_W": 0,
+    "best_loss": 4.63236,
+    "no_warmup_cost": 0.0,
+    "near_best_W": [
+     0,
+     10
+    ],
+    "Ws": [
+     0,
+     5,
+     10,
+     20,
+     40,
+     80,
+     160
+    ],
+    "edge": false
+   },
+   "off": {
+    "best_W": 5,
+    "best_loss": 4.63401,
+    "no_warmup_cost": 0.01037,
+    "near_best_W": [
+     5,
+     20
+    ],
+    "Ws": [
+     0,
+     5,
+     10,
+     20,
+     40,
+     80,
+     160
+    ],
+    "edge": false
+   },
+   "same_best": false,
+   "best_W_ratio": 2.0,
+   "off_best_in_on_near": true,
+   "on_best_in_off_near": false,
+   "on_loss_at_off_best": 0.00273,
+   "off_loss_at_on_best": 0.01037
+  },
+  {
+   "setting": "main",
+   "lr": 0.06,
+   "on": {
+    "best_W": 40,
+    "best_loss": 4.65597,
+    "no_warmup_cost": 0.031,
+    "near_best_W": [
+     10,
+     40
+    ],
+    "Ws": [
+     0,
+     10,
+     20,
+     40,
+     80
+    ],
+    "edge": false
+   },
+   "off": {
+    "best_W": 10,
+    "best_loss": 4.65296,
+    "no_warmup_cost": 0.03922,
+    "near_best_W": [
+     10,
+     40
+    ],
+    "Ws": [
+     0,
+     10,
+     20,
+     40,
+     80
+    ],
+    "edge": false
+   },
+   "same_best": false,
+   "best_W_ratio": 0.3333333333333333,
+   "off_best_in_on_near": true,
+   "on_best_in_off_near": true,
+   "on_loss_at_off_best": 0.00994,
+   "off_loss_at_on_best": 0.00195
+  },
+  {
+   "setting": "main",
+   "lr": 0.1,
+   "on": {
+    "best_W": 40,
+    "best_loss": 4.67795,
+    "no_warmup_cost": 0.08872,
+    "near_best_W": [
+     40,
+     40
+    ],
+    "Ws": [
+     0,
+     5,
+     10,
+     20,
+     40,
+     80,
+     160
+    ],
+    "edge": false
+   },
+   "off": {
+    "best_W": 40,
+    "best_loss": 4.67718,
+    "no_warmup_cost": 0.15238,
+    "near_best_W": [
+     40,
+     80
+    ],
+    "Ws": [
+     0,
+     5,
+     10,
+     20,
+     40,
+     80,
+     160
+    ],
+    "edge": false
+   },
+   "same_best": true,
+   "best_W_ratio": 1.0,
+   "off_best_in_on_near": true,
+   "on_best_in_off_near": true,
+   "on_loss_at_off_best": 0.0,
+   "off_loss_at_on_best": 0.0
+  },
+  {
+   "setting": "main",
+   "lr": 0.2,
+   "on": {
+    "best_W": 80,
+    "best_loss": 4.75303,
+    "no_warmup_cost": 0.64602,
+    "near_best_W": [
+     80,
+     80
+    ],
+    "Ws": [
+     0,
+     5,
+     10,
+     20,
+     40,
+     80,
+     160
+    ],
+    "edge": false
+   },
+   "off": {
+    "best_W": 80,
+    "best_loss": 4.74339,
+    "no_warmup_cost": 1.22874,
+    "near_best_W": [
+     80,
+     80
+    ],
+    "Ws": [
+     0,
+     5,
+     10,
+     20,
+     40,
+     80,
+     160
+    ],
+    "edge": false
+   },
+   "same_best": true,
+   "best_W_ratio": 1.0,
+   "off_best_in_on_near": true,
+   "on_best_in_off_near": true,
+   "on_loss_at_off_best": 0.0,
+   "off_loss_at_on_best": 0.0
+  },
+  {
+   "setting": "width32",
+   "lr": 0.01,
+   "on": {
+    "best_W": 10,
+    "best_loss": 4.69238,
+    "no_warmup_cost": 0.00568,
+    "near_best_W": [
+     0,
+     40
+    ],
+    "Ws": [
+     0,
+     10,
+     40
+    ],
+    "edge": false
+   },
+   "off": {
+    "best_W": 10,
+    "best_loss": 4.69735,
+    "no_warmup_cost": 0.00088,
+    "near_best_W": [
+     0,
+     40
+    ],
+    "Ws": [
+     0,
+     10,
+     40
+    ],
+    "edge": false
+   },
+   "same_best": true,
+   "best_W_ratio": 1.0,
+   "off_best_in_on_near": true,
+   "on_best_in_off_near": true,
+   "on_loss_at_off_best": 0.0,
+   "off_loss_at_on_best": 0.0
+  },
+  {
+   "setting": "width32",
+   "lr": 0.03,
+   "on": {
+    "best_W": 80,
+    "best_loss": 4.66781,
+    "no_warmup_cost": 0.01241,
+    "near_best_W": [
+     10,
+     80
+    ],
+    "Ws": [
+     0,
+     10,
+     40,
+     80
+    ],
+    "edge": true
+   },
+   "off": {
+    "best_W": 80,
+    "best_loss": 4.66853,
+    "no_warmup_cost": 0.0104,
+    "near_best_W": [
+     10,
+     80
+    ],
+    "Ws": [
+     0,
+     10,
+     40,
+     80
+    ],
+    "edge": true
+   },
+   "same_best": true,
+   "best_W_ratio": 1.0,
+   "off_best_in_on_near": true,
+   "on_best_in_off_near": true,
+   "on_loss_at_off_best": 0.0,
+   "off_loss_at_on_best": 0.0
+  },
+  {
+   "setting": "width32",
+   "lr": 0.1,
+   "on": {
+    "best_W": 40,
+    "best_loss": 4.69872,
+    "no_warmup_cost": 0.10929,
+    "near_best_W": [
+     40,
+     80
+    ],
+    "Ws": [
+     0,
+     10,
+     20,
+     40,
+     80,
+     160
+    ],
+    "edge": false
+   },
+   "off": {
+    "best_W": 80,
+    "best_loss": 4.70097,
+    "no_warmup_cost": 0.10421,
+    "near_best_W": [
+     80,
+     80
+    ],
+    "Ws": [
+     0,
+     10,
+     20,
+     40,
+     80,
+     160
+    ],
+    "edge": false
+   },
+   "same_best": false,
+   "best_W_ratio": 1.8888888888888888,
+   "off_best_in_on_near": true,
+   "on_best_in_off_near": false,
+   "on_loss_at_off_best": 0.00195,
+   "off_loss_at_on_best": 0.02195
+  },
+  {
+   "setting": "width32",
+   "lr": 0.2,
+   "on": {
+    "best_W": 80,
+    "best_loss": 4.7929,
+    "no_warmup_cost": 0.5483,
+    "near_best_W": [
+     40,
+     80
+    ],
+    "Ws": [
+     0,
+     10,
+     20,
+     40,
+     80,
+     160
+    ],
+    "edge": false
+   },
+   "off": {
+    "best_W": 80,
+    "best_loss": 4.78441,
+    "no_warmup_cost": 0.72889,
+    "near_best_W": [
+     40,
+     80
+    ],
+    "Ws": [
+     0,
+     10,
+     20,
+     40,
+     80,
+     160
+    ],
+    "edge": false
+   },
+   "same_best": true,
+   "best_W_ratio": 1.0,
+   "off_best_in_on_near": true,
+   "on_best_in_off_near": true,
+   "on_loss_at_off_best": 0.0,
+   "off_loss_at_on_best": 0.0
+  },
+  {
+   "setting": "steps400",
+   "lr": 0.01,
+   "on": {
+    "best_W": 20,
+    "best_loss": 4.33319,
+    "no_warmup_cost": 0.05747,
+    "near_best_W": [
+     10,
+     20
+    ],
+    "Ws": [
+     0,
+     10,
+     20,
+     40
+    ],
+    "edge": false
+   },
+   "off": {
+    "best_W": 0,
+    "best_loss": 4.45598,
+    "no_warmup_cost": 0.0,
+    "near_best_W": [
+     0,
+     40
+    ],
+    "Ws": [
+     0,
+     10,
+     20,
+     40
+    ],
+    "edge": false
+   },
+   "same_best": false,
+   "best_W_ratio": 0.2,
+   "off_best_in_on_near": false,
+   "on_best_in_off_near": true,
+   "on_loss_at_off_best": 0.05747,
+   "off_loss_at_on_best": 0.00708
+  },
+  {
+   "setting": "steps400",
+   "lr": 0.03,
+   "on": {
+    "best_W": 0,
+    "best_loss": 4.43768,
+    "no_warmup_cost": 0.0,
+    "near_best_W": [
+     0,
+     0
+    ],
+    "Ws": [
+     0,
+     10,
+     40
+    ],
+    "edge": false
+   },
+   "off": {
+    "best_W": 0,
+    "best_loss": 4.44726,
+    "no_warmup_cost": 0.0,
+    "near_best_W": [
+     0,
+     0
+    ],
+    "Ws": [
+     0,
+     10,
+     40
+    ],
+    "edge": false
+   },
+   "same_best": true,
+   "best_W_ratio": 1.0,
+   "off_best_in_on_near": true,
+   "on_best_in_off_near": true,
+   "on_loss_at_off_best": 0.0,
+   "off_loss_at_on_best": 0.0
+  },
+  {
+   "setting": "steps400",
+   "lr": 0.1,
+   "on": {
+    "best_W": 80,
+    "best_loss": 4.501,
+    "no_warmup_cost": 0.04595,
+    "near_best_W": [
+     40,
+     80
+    ],
+    "Ws": [
+     0,
+     10,
+     20,
+     40,
+     80
+    ],
+    "edge": true
+   },
+   "off": {
+    "best_W": 40,
+    "best_loss": 4.51717,
+    "no_warmup_cost": 0.08735,
+    "near_best_W": [
+     40,
+     80
+    ],
+    "Ws": [
+     0,
+     10,
+     20,
+     40,
+     80
+    ],
+    "edge": false
+   },
+   "same_best": false,
+   "best_W_ratio": 0.5294117647058824,
+   "off_best_in_on_near": true,
+   "on_best_in_off_near": true,
+   "on_loss_at_off_best": 0.00884,
+   "off_loss_at_on_best": 0.00394
+  },
+  {
+   "setting": "steps400",
+   "lr": 0.2,
+   "on": {
+    "best_W": 80,
+    "best_loss": 4.56394,
+    "no_warmup_cost": 0.22234,
+    "near_best_W": [
+     80,
+     80
+    ],
+    "Ws": [
+     0,
+     10,
+     20,
+     40,
+     80
+    ],
+    "edge": true
+   },
+   "off": {
+    "best_W": 80,
+    "best_loss": 4.55846,
+    "no_warmup_cost": 1.30636,
+    "near_best_W": [
+     80,
+     80
+    ],
+    "Ws": [
+     0,
+     10,
+     20,
+     40,
+     80
+    ],
+    "edge": true
+   },
+   "same_best": true,
+   "best_W_ratio": 1.0,
+   "off_best_in_on_near": true,
+   "on_best_in_off_near": true,
+   "on_loss_at_off_best": 0.0,
+   "off_loss_at_on_best": 0.0
+  }
+ ],
+ "best_overall": {
+  "main_qk1": {
+   "lr": 0.01,
+   "W": 5,
+   "loss": 4.58984
+  },
+  "main_qk0": {
+   "lr": 0.01,
+   "W": 0,
+   "loss": 4.60446
+  },
+  "width32_qk1": {
+   "lr": 0.03,
+   "W": 20,
+   "loss": 4.6667
+  },
+  "width32_qk0": {
+   "lr": 0.03,
+   "W": 80,
+   "loss": 4.66853
+  },
+  "steps400_qk1": {
+   "lr": 0.01,
+   "W": 20,
+   "loss": 4.33319
+  },
+  "steps400_qk0": {
+   "lr": 0.03,
+   "W": 0,
+   "loss": 4.44726
+  }
+ },
+ "reruns": [
+  {
+   "cell": [
+    "main",
+    1,
+    0.1
+   ],
+   "W": 0,
+   "stored": 4.76667,
+   "rerun": 4.76657,
+   "diff": -0.0001
+  },
+  {
+   "cell": [
+    "main",
+    1,
+    0.2
+   ],
+   "W": 40,
+   "stored": 4.76985,
+   "rerun": 4.76913,
+   "diff": -0.00072
+  },
+  {
+   "cell": [
+    "steps400",
+    1,
+    0.01
+   ],
+   "W": 0,
+   "stored": 4.39066,
+   "rerun": 4.39066,
+   "diff": 0.0
+  },
+  {
+   "cell": [
+    "steps400",
+    1,
+    0.01
+   ],
+   "W": 20,
+   "stored": 4.33319,
+   "rerun": 4.33319,
+   "diff": 0.0
+  },
+  {
+   "cell": [
+    "width32",
+    1,
+    0.1
+   ],
+   "W": 40,
+   "stored": 4.69872,
+   "rerun": 4.69907,
+   "diff": 0.00035
+  },
+  {
+   "cell": [
+    "steps400",
+    1,
+    0.03
+   ],
+   "W": 0,
+   "stored": 4.43768,
+   "rerun": 4.43768,
+   "diff": 0.0
+  }
+ ],
+ "n_rows": {
+  "reused": 112,
+  "new": 77
+ },
+ "n_cells": 14,
+ "n_same_best": 8,
+ "n_within_tie": 11,
+ "max_swap_cost": 0.05747,
+ "rules": [
+  {
+   "rule": "B1 no warmup (Kosson et al. 2024; Xiong et al. 2020)",
+   "qk_on": 0.1267,
+   "qk_off": 0.2621,
+   "qk_on_max": 0.646,
+   "qk_off_max": 1.3064
+  },
+  {
+   "rule": "B2 1% of the run (Biderman et al. 2023, Pythia)",
+   "qk_on": 0.1066,
+   "qk_off": 0.2251,
+   "qk_on_max": 0.6116,
+   "qk_off_max": 1.1779
+  },
+  {
+   "rule": "B3 2/(1-beta2) = 40 steps for Adam beta2 0.95 (Ma and Yarats 2021)",
+   "qk_on": 0.014,
+   "qk_off": 0.0109,
+   "qk_on_max": 0.0322,
+   "qk_off_max": 0.0282
+  },
+  {
+   "rule": "B4 grows with the learning rate, W = 40 x lr/0.1 (Kalra and Barkeshli 2024)",
+   "qk_on": 0.0061,
+   "qk_off": 0.0042,
+   "qk_on_max": 0.0284,
+   "qk_off_max": 0.022
+  },
+  {
+   "rule": "B5 length tuned at each learning rate and arm (Topollai and Choromanska 2026, upper bound)",
+   "qk_on": 0.0,
+   "qk_off": 0.0,
+   "qk_on_max": 0.0,
+   "qk_off_max": 0.0
+  },
+  {
+   "rule": "No warmup with QK-norm, tuned length without it (the common belief)",
+   "qk_on": 0.1267,
+   "qk_off": 0.0,
+   "qk_on_max": 0.646,
+   "qk_off_max": 0.0
+  },
+  {
+   "rule": "Ours: tune the length with QK-norm on, reuse it with QK-norm off",
+   "qk_on": 0.0,
+   "qk_off": 0.0034,
+   "qk_on_max": 0.0,
+   "qk_off_max": 0.022
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+{"tag": "qk1_d64_b16_T400_W0_lr0.01", "args": {"data": "fineweb_v1024", "d": 64, "layers": 2, "heads": 2, "seq": 64, "batch": 16, "steps": 400, "sched": "cos", "eval_tokens": 131072, "qk_norm": 1, "warmup_steps": 0, "lr": 0.01}}
+{"tag": "qk1_d64_b16_T400_W20_lr0.01", "args": {"data": "fineweb_v1024", "d": 64, "layers": 2, "heads": 2, "seq": 64, "batch": 16, "steps": 400, "sched": "cos", "eval_tokens": 131072, "qk_norm": 1, "warmup_steps": 20, "lr": 0.01}}
+{"tag": "qk1_d64_b16_T400_W0_lr0.03", "args": {"data": "fineweb_v1024", "d": 64, "layers": 2, "heads": 2, "seq": 64, "batch": 16, "steps": 400, "sched": "cos", "eval_tokens": 131072, "qk_norm": 1, "warmup_steps": 0, "lr": 0.03}}
+{"tag": "qk1_d32_b16_T200_W40_lr0.1", "args": {"data": "fineweb_v1024", "d": 32, "layers": 2, "heads": 2, "seq": 64, "batch": 16, "steps": 200, "sched": "cos", "eval_tokens": 131072, "qk_norm": 1, "warmup_steps": 40, "lr": 0.1}}
